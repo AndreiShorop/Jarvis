@@ -1,0 +1,52 @@
+{
+  "applications": {
+    "dota": {
+      "keywords": ["доточку", "дотку","доту", "дота", "dota"],
+      "action": "steam",
+      "app_id": "570",
+      "description": "Dota 2"
+    },
+    "youtube": {
+      "keywords": ["youtube", "ютуб", "тубе"],
+      "action": "web",
+      "url": "https://www.youtube.com",
+      "description": "YouTube"
+    },
+    "pornhub": {
+      "keywords": ["pornhub", "порнхаб", "порно"],
+      "action": "web",
+      "url": "https://www.pornhub.com",
+      "description": "Pornhub"
+    },
+    "tastydrop": {
+      "keywords": ["лудить","дэпнуть бы","tastydrop", "тастидроп"],
+      "action": "web",
+      "url": "https://tastydrop.is",
+      "description": "TastyDrop"
+    },
+
+
+    "firefox": {
+      "keywords": ["firefox", "браузер", "браузер firefox"],
+      "action": "app",
+      "path": "firefox",
+      "description": "Firefox"
+    },
+    "vscode": {
+      "keywords": ["vscode", "код", "visual studio code"],
+      "action": "app",
+      "path": "code",
+      "description": "Visual Studio Code"
+    }
+  },
+  "commands": {
+    "exit": {
+      "keywords": ["иди на хуй", "выход", "выключись", "exit", "quit"],
+      "description": "Exit assistant"
+    },
+    "help": {
+      "keywords": ["помощь", "help", "команды", "что ты можешь"],
+      "description": "Show help"
+    }
+  }
+}
